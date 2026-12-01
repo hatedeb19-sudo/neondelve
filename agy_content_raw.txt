@@ -1,0 +1,500 @@
+{
+  "blocks": [
+    {
+      "id": "air",
+      "name": "Void Air",
+      "glyph": " ",
+      "fg": "#000000",
+      "bg": "#06060c",
+      "hardness": 0,
+      "solid": false,
+      "light": 0,
+      "drops": null,
+      "tier": 0
+    },
+    {
+      "id": "neon_turf",
+      "name": "Neon Turf",
+      "glyph": "^",
+      "fg": "#39ff14",
+      "bg": "#09140a",
+      "hardness": 0.5,
+      "solid": true,
+      "light": 0,
+      "drops": "silt_soil",
+      "tier": 0
+    },
+    {
+      "id": "silt_soil",
+      "name": "Carbon Silt",
+      "glyph": ":",
+      "fg": "#9b5de5",
+      "bg": "#120b1c",
+      "hardness": 0.4,
+      "solid": true,
+      "light": 0,
+      "drops": "silt_soil",
+      "tier": 0
+    },
+    {
+      "id": "basalt_slab",
+      "name": "Grid Basalt",
+      "glyph": "#",
+      "fg": "#6c7bbd",
+      "bg": "#0d101c",
+      "hardness": 1.4,
+      "solid": true,
+      "light": 0,
+      "drops": "basalt_slab",
+      "tier": 0
+    },
+    {
+      "id": "null_substrate",
+      "name": "Null Substrate",
+      "glyph": "X",
+      "fg": "#ff007f",
+      "bg": "#14040c",
+      "hardness": -1,
+      "solid": true,
+      "light": 0,
+      "drops": null,
+      "tier": 3
+    },
+    {
+      "id": "fiber_trunk",
+      "name": "Fiber Trunk",
+      "glyph": "|",
+      "fg": "#ff9e00",
+      "bg": "#1a1005",
+      "hardness": 0.9,
+      "solid": true,
+      "light": 0,
+      "drops": "fiber_trunk",
+      "tier": 0
+    },
+    {
+      "id": "holo_canopy",
+      "name": "Holo Canopy",
+      "glyph": "&",
+      "fg": "#00f5d4",
+      "bg": "#041816",
+      "hardness": 0.25,
+      "solid": true,
+      "light": 1,
+      "drops": "pulse_berry",
+      "tier": 0
+    },
+    {
+      "id": "phosphor_grit",
+      "name": "Phosphor Grit",
+      "glyph": ".",
+      "fg": "#ffd60a",
+      "bg": "#1a1606",
+      "hardness": 0.35,
+      "solid": true,
+      "light": 0,
+      "drops": "phosphor_grit",
+      "tier": 0
+    },
+    {
+      "id": "cryo_coolant",
+      "name": "Cryo Coolant",
+      "glyph": "~",
+      "fg": "#00bbf9",
+      "bg": "#031524",
+      "hardness": 0.2,
+      "solid": false,
+      "light": 2,
+      "drops": null,
+      "tier": 0
+    },
+    {
+      "id": "volt_vein",
+      "name": "Volt Vein",
+      "glyph": "+",
+      "fg": "#00f5d4",
+      "bg": "#0a1a1c",
+      "hardness": 1.8,
+      "solid": true,
+      "light": 1,
+      "drops": "volt_shard",
+      "tier": 1
+    },
+    {
+      "id": "plasma_vein",
+      "name": "Plasma Vein",
+      "glyph": "*",
+      "fg": "#ff2a85",
+      "bg": "#1c0814",
+      "hardness": 2.6,
+      "solid": true,
+      "light": 2,
+      "drops": "plasma_cell",
+      "tier": 2
+    },
+    {
+      "id": "aether_vein",
+      "name": "Aether Vein",
+      "glyph": "$",
+      "fg": "#c77dff",
+      "bg": "#17071e",
+      "hardness": 3.8,
+      "solid": true,
+      "light": 3,
+      "drops": "aether_core",
+      "tier": 3
+    },
+    {
+      "id": "lumen_moss",
+      "name": "Lumen Moss",
+      "glyph": ";",
+      "fg": "#72efdd",
+      "bg": "#061c1a",
+      "hardness": 0.4,
+      "solid": true,
+      "light": 8,
+      "drops": "lumen_moss",
+      "tier": 0
+    },
+    {
+      "id": "cyber_ash",
+      "name": "Synth Ash",
+      "glyph": "%",
+      "fg": "#f72585",
+      "bg": "#190814",
+      "hardness": 0.45,
+      "solid": true,
+      "light": 0,
+      "drops": "cyber_ash",
+      "tier": 0
+    },
+    {
+      "id": "synth_plank",
+      "name": "Synth Plank",
+      "glyph": "=",
+      "fg": "#ffbe0b",
+      "bg": "#1f1505",
+      "hardness": 0.8,
+      "solid": true,
+      "light": 0,
+      "drops": "synth_plank",
+      "tier": 0
+    },
+    {
+      "id": "alloy_brick",
+      "name": "Alloy Brick",
+      "glyph": "H",
+      "fg": "#00bbf9",
+      "bg": "#0a1524",
+      "hardness": 2.2,
+      "solid": true,
+      "light": 0,
+      "drops": "alloy_brick",
+      "tier": 0
+    },
+    {
+      "id": "neon_beacon",
+      "name": "Neon Beacon",
+      "glyph": "0",
+      "fg": "#00ffff",
+      "bg": "#062229",
+      "hardness": 0.6,
+      "solid": true,
+      "light": 12,
+      "drops": "neon_beacon",
+      "tier": 0
+    }
+  ],
+  "items": [
+    {
+      "id": "carbon_cutter",
+      "name": "Carbon Cutter",
+      "glyph": "T",
+      "fg": "#ffbe0b",
+      "kind": "tool",
+      "tier": 1,
+      "damage": 6
+    },
+    {
+      "id": "volt_ripper",
+      "name": "Volt Ripper",
+      "glyph": "T",
+      "fg": "#00f5d4",
+      "kind": "tool",
+      "tier": 2,
+      "damage": 10
+    },
+    {
+      "id": "plasma_bore",
+      "name": "Plasma Bore",
+      "glyph": "T",
+      "fg": "#ff2a85",
+      "kind": "tool",
+      "tier": 3,
+      "damage": 15
+    },
+    {
+      "id": "pulse_blade",
+      "name": "Pulse Blade",
+      "glyph": "/",
+      "fg": "#00ffff",
+      "kind": "tool",
+      "tier": 1,
+      "damage": 16
+    },
+    {
+      "id": "aether_glaive",
+      "name": "Aether Glaive",
+      "glyph": "!",
+      "fg": "#c77dff",
+      "kind": "tool",
+      "tier": 3,
+      "damage": 28
+    },
+    {
+      "id": "volt_shard",
+      "name": "Volt Shard",
+      "glyph": "+",
+      "fg": "#00f5d4",
+      "kind": "material"
+    },
+    {
+      "id": "plasma_cell",
+      "name": "Plasma Cell",
+      "glyph": "*",
+      "fg": "#ff2a85",
+      "kind": "material"
+    },
+    {
+      "id": "aether_core",
+      "name": "Aether Core",
+      "glyph": "$",
+      "fg": "#c77dff",
+      "kind": "material"
+    },
+    {
+      "id": "static_wire",
+      "name": "Static Wire",
+      "glyph": "~",
+      "fg": "#39ff14",
+      "kind": "material"
+    },
+    {
+      "id": "fuse_powder",
+      "name": "Fuse Powder",
+      "glyph": ":",
+      "fg": "#ff9e00",
+      "kind": "material"
+    },
+    {
+      "id": "pulse_berry",
+      "name": "Pulse Berry",
+      "glyph": "o",
+      "fg": "#39ff14",
+      "kind": "food",
+      "heal": 15
+    },
+    {
+      "id": "synth_ration",
+      "name": "Synth Ration",
+      "glyph": "=",
+      "fg": "#ffbe0b",
+      "kind": "food",
+      "heal": 40
+    }
+  ],
+  "recipes": [
+    {
+      "out": "synth_plank",
+      "count": 4,
+      "in": {
+        "fiber_trunk": 1
+      }
+    },
+    {
+      "out": "carbon_cutter",
+      "count": 1,
+      "in": {
+        "synth_plank": 4,
+        "basalt_slab": 3
+      }
+    },
+    {
+      "out": "volt_ripper",
+      "count": 1,
+      "in": {
+        "synth_plank": 2,
+        "volt_shard": 4
+      }
+    },
+    {
+      "out": "plasma_bore",
+      "count": 1,
+      "in": {
+        "volt_shard": 3,
+        "plasma_cell": 4
+      }
+    },
+    {
+      "out": "pulse_blade",
+      "count": 1,
+      "in": {
+        "synth_plank": 2,
+        "volt_shard": 3
+      }
+    },
+    {
+      "out": "aether_glaive",
+      "count": 1,
+      "in": {
+        "plasma_cell": 3,
+        "aether_core": 2,
+        "static_wire": 2
+      }
+    },
+    {
+      "out": "neon_beacon",
+      "count": 2,
+      "in": {
+        "synth_plank": 2,
+        "lumen_moss": 2
+      }
+    },
+    {
+      "out": "alloy_brick",
+      "count": 4,
+      "in": {
+        "basalt_slab": 4,
+        "volt_shard": 1
+      }
+    },
+    {
+      "out": "synth_ration",
+      "count": 1,
+      "in": {
+        "pulse_berry": 2,
+        "lumen_moss": 1
+      }
+    },
+    {
+      "out": "static_wire",
+      "count": 2,
+      "in": {
+        "volt_shard": 2,
+        "phosphor_grit": 2
+      }
+    },
+    {
+      "out": "fuse_powder",
+      "count": 2,
+      "in": {
+        "cyber_ash": 3,
+        "phosphor_grit": 2
+      }
+    },
+    {
+      "out": "plasma_cell",
+      "count": 1,
+      "in": {
+        "fuse_powder": 2,
+        "volt_shard": 2
+      }
+    }
+  ],
+  "mobs": [
+    {
+      "id": "glitch_hare",
+      "name": "Glitch Hare",
+      "glyph": "r",
+      "fg": "#39ff14",
+      "hp": 18,
+      "damage": 0,
+      "speed": 5.2,
+      "behavior": "flee",
+      "spawn": "day_surface",
+      "drops": "pulse_berry"
+    },
+    {
+      "id": "null_stalker",
+      "name": "Null Stalker",
+      "glyph": "S",
+      "fg": "#ff007f",
+      "hp": 40,
+      "damage": 10,
+      "speed": 3.8,
+      "behavior": "chase",
+      "spawn": "night_surface",
+      "drops": "static_wire"
+    },
+    {
+      "id": "capacitor_mite",
+      "name": "Capacitor Mite",
+      "glyph": "m",
+      "fg": "#ff9e00",
+      "hp": 28,
+      "damage": 26,
+      "speed": 4.1,
+      "behavior": "explode",
+      "spawn": "night_surface",
+      "drops": "fuse_powder"
+    },
+    {
+      "id": "prism_drifter",
+      "name": "Prism Drifter",
+      "glyph": "D",
+      "fg": "#b5179e",
+      "hp": 55,
+      "damage": 14,
+      "speed": 2.6,
+      "behavior": "wander",
+      "spawn": "caves",
+      "drops": "volt_shard"
+    }
+  ],
+  "biomes": [
+    {
+      "id": "neon_gridlands",
+      "name": "Neon Gridlands",
+      "surface": "neon_turf",
+      "subsurface": "silt_soil",
+      "tree_chance": 0.22,
+      "sky_top": "#090418",
+      "sky_bottom": "#240b36"
+    },
+    {
+      "id": "phosphor_dunes",
+      "name": "Phosphor Dunes",
+      "surface": "phosphor_grit",
+      "subsurface": "phosphor_grit",
+      "tree_chance": 0.03,
+      "sky_top": "#12081c",
+      "sky_bottom": "#3d1245"
+    },
+    {
+      "id": "magenta_wastes",
+      "name": "Magenta Wastes",
+      "surface": "cyber_ash",
+      "subsurface": "basalt_slab",
+      "tree_chance": 0.07,
+      "sky_top": "#140412",
+      "sky_bottom": "#420a2c"
+    },
+    {
+      "id": "lumen_canopy",
+      "name": "Lumen Canopy",
+      "surface": "lumen_moss",
+      "subsurface": "silt_soil",
+      "tree_chance": 0.42,
+      "sky_top": "#04101c",
+      "sky_bottom": "#0b2c3d"
+    }
+  ],
+  "tips": [
+    "Jack into a Carbon Cutter before sundown; bare knuckles won't crack Volt Veins.",
+    "Wire Neon Beacons along your shafts so Null Stalkers lose the dark.",
+    "Keep distance from Capacitor Mites—their overload clears rock and chrome alike.",
+    "Harvest Holo Canopies for Pulse Berries before your vitals flatline.",
+    "Deep Grid Basalt hides Plasma and Aether seams; bring a high-tier bore.",
+    "Null Substrate marks the terminal floor—no rig in the sector cuts past it."
+  ]
+}

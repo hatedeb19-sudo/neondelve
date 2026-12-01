@@ -1,0 +1,7 @@
+You are code-reviewing the engine of NEONDELVE, a neon ASCII 2D sandbox game. You designed its content (content.json); Claude wrote the engine in src/template.html (single-file HTML/JS, canvas renderer). Read src/template.html and content.json in this directory. Do NOT modify any files and do NOT run shell commands - read only.
+
+Report, as a concise numbered list (max 12 items), the most important:
+1. Real bugs (wrong logic, crashes, physics/collision glitches, inventory dupes, save/load problems) - cite the function name and quote the offending line.
+2. Places where the engine misuses or ignores your content design (block/item/mob/biome fields that are not honoured, balance problems in progression).
+3. Up to 3 high-impact "make it look cooler" suggestions specific to the neon/ASCII renderer.
+Be specific and terse. No praise, no preamble.
